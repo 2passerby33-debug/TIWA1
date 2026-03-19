@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>TIWA｜雙語關懷專員徵才</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --warm1: #F5E6D3;
+            --warm2: #E8C99A;
+            --orange: #D4752A;
+            --orange-deep: #B85C1A;
+            --cream: #FBF5EC;
+            --text-dark: #2C1A0E;
+            --text-mid: #6B4C2A;
+            --red-accent: #C0392B;
+            --white: #FFFFFF;
+            --soft-shadow: 0 4px 20px rgba(180,100,30,0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background: var(--cream);
+            color: var(--text-dark);
+            overflow-x: hidden;
+            font-size: 15px;
+            line-height: 1.75;
+            max-width: 480px;
+            margin: 0 auto;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 100svh;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            background: #2C1A0E;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url('data:image/jpeg;base64,...'); /* 背景圖片 */
+            background-size: cover;
+            background-position: center;
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            height: 100%;
+            padding: 40px 20px;
+            color: var(--white);
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 20px;
+            font-family: 'Noto Serif TC', serif;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .cta-button {
+            background: var(--orange);
+            color: var(--white);
+            padding: 15px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: var(--soft-shadow);
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            background: var(--orange-deep);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(180,100,30,0.25);
+        }
+
+        /* 其他區域 */
+        .section {
+            padding: 60px 20px;
+            background: var(--cream);
+        }
+
+        .section h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: var(--orange);
+            font-family: 'Noto Serif TC', serif;
+        }
+
+        .content {
+            line-height: 1.8;
+            color: var(--text-mid);
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1>TIWA</h1>
+            <h2>雙語關懷專員徵才</h2>
+            <p>我們正在尋找熱情且充滿關懷的夥伴</p>
+            <button class="cta-button">了解更多</button>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>職位介紹</h2>
+        <div class="content">
+            <p>我們尋找具有雙語能力的關懷專員...</p>
+        </div>
+    </section>
+</body>
+</html>
